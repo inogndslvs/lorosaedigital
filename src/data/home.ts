@@ -1,77 +1,77 @@
 export const homeNavItems = [
-  { label: "Beranda", href: "/" },
-  { label: "Tentang Kami", href: "/tentang-kami" },
-  { label: "Layanan", href: "/layanan" },
+  { label: "Uma", href: "/" },
+  { label: "Kona-ba Ami", href: "/tentang-kami" },
+  { label: "Servisu", href: "/layanan" },
   { label: "Portofolio", href: "/portofolio" },
-  { label: "Kontak", href: "/kontak" },
+  { label: "Kontaktu", href: "/kontak" },
 ] as const;
 
 export const homeHero = {
-  badge: "Solusi Digital Terpercaya",
-  title: "Website Profesional dan Solusi Digital untuk",
-  highlight: "Bisnis Anda",
+  badge: "Solusaun digital ne'ebe konfiavel",
+  title: "Website profisional no solusaun digital ba",
+  highlight: "Ita nia biznes",
   description:
-    "Kami membantu bisnis Anda tumbuh lebih cepat dengan kehadiran digital yang modern, responsif, dan terpercaya. Mulai transformasi digital Anda hari ini.",
-  primaryCta: { label: "Konsultasi Gratis", href: "/kontak" },
-  secondaryCta: { label: "Lihat Portfolio", href: "/portofolio" },
+    "Ami ajuda ita nia biznes kresi liu lalais ho prezensa digital ne'ebe modernu, responsivu, no konfiavel. Hahu transformasaun digital agora.",
+  primaryCta: { label: "Konsultasaun gratis", href: "/kontak" },
+  secondaryCta: { label: "Haree portofolio", href: "/portofolio" },
   image: {
     src: "/Body.png",
     alt: "Preview interior workspace",
   },
   stat: {
-    title: "100+ Proyek Selesai",
-    subtitle: "Kepuasan Client 100%",
+    title: "Projetu 100+ remata",
+    subtitle: "Satisfasaun kliente 100%",
   },
 } as const;
 
 export const homeBenefits = {
-  title: "Mengapa Bisnis Anda Membutuhkan Website?",
+  title: "Tansaa ita nia biznes presiza website?",
   items: [
     {
       icon: "shield-check",
-      title: "Meningkatkan Kredibilitas",
-      desc: "Bisnis dengan website terlihat lebih profesional dan lebih dipercaya oleh calon pelanggan.",
+      title: "Hasae kredibilidade",
+      desc: "Biznes ho website haree profisional no konfiavel ba kliente foun.",
     },
     {
       icon: "globe",
-      title: "Jangkauan Pasar Luas",
-      desc: "Website memungkinkan bisnis Anda diakses dari mana saja, tanpa batas geografis.",
+      title: "Alkanse merkadu luas",
+      desc: "Website permite ema buka informasaun husi fatin hotu, la iha limitasaun geografia.",
     },
     {
       icon: "clock",
-      title: "Tersedia 24/7",
-      desc: "Website bekerja untuk Anda siang dan malam, meski pelanggan belum sempat menghubungi Anda.",
+      title: "Disponivel 24/7",
+      desc: "Website servisu loron no kalan, maski kliente seidauk kontaktu ita.",
     },
     {
       icon: "arrow-right",
-      title: "Pemasaran Efektif",
-      desc: "Sarana promosi yang jauh lebih mudah dan terukur dibanding media cetak konvensional.",
+      title: "Marketing efetivu",
+      desc: "Meiu promosaun ne'ebe fasil no bele medida, diak liu media print konvensional.",
     },
   ],
 } as const;
 
 export const homeServices = {
-  eyebrow: "Layanan Kami",
-  title: "Solusi Digital End-to-End",
-  allServicesLink: { label: "Semua Layanan", href: "/layanan" },
+  eyebrow: "Ami Nia Servisu",
+  title: "Solusaun digital kompletu",
+  allServicesLink: { label: "Servisu hotu", href: "/layanan" },
   items: [
     {
-      title: "Company Profile",
+      title: "Perfil Kompania",
       image:
         "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80",
     },
     {
-      title: "Hotel & Resort",
+      title: "Hotel no Resort",
       image:
         "https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=1200&q=80",
     },
     {
-      title: "Sekolah & Kampus",
+      title: "Eskola no Kampus",
       image:
         "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80",
     },
     {
-      title: "Custom App",
+      title: "App kustom",
       image:
         "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80",
     },
@@ -79,50 +79,55 @@ export const homeServices = {
 } as const;
 
 export const homeWhyUs = {
-  title: "Mengapa Memilih Lorosae Digital?",
+  title: "Tansaa hili Lorosae Digital?",
   description:
-    "Kami tidak hanya membangun website, kami membangun identitas digital yang berorientasi pada hasil dan pertumbuhan bisnis Anda.",
+    "Ami la deit halo website, ami halo identidade digital ne'ebe fó rezultadu no kresimentu ba ita nia biznes.",
   items: [
     {
       icon: "sparkles",
-      title: "Desain Eksklusif",
-      desc: "Setiap desain dibuat khusus untuk mencerminkan karakter unik brand Anda.",
+      title: "Dezenhu eksklusivu",
+      desc: "Dezenhu ida-idak halo khusus atu hatudu karakter unik ita nia brand.",
     },
     {
       icon: "layout-grid",
-      title: "Performa Tinggi",
-      desc: "Website cepat dan ringan, dioptimalkan untuk skor Google PageSpeed yang maksimal.",
+      title: "Performansa aas",
+      desc: "Website lalais no ringan, otimiza ba skor Google PageSpeed ne'ebe boot.",
     },
     {
       icon: "monitor",
-      title: "Responsive Design",
-      desc: "Tampilan sempurna di semua perangkat, mulai dari smartphone hingga desktop layar lebar.",
+      title: "Dezenhu responsivu",
+      desc: "Haree diak iha dispozitivu hotu, husi smartphone to'o desktop ekran boot.",
     },
     {
       icon: "wrench",
-      title: "Support Lifetime",
-      desc: "Bantuan teknis yang responsif dan pemeliharaan berkala untuk menjaga website tetap aman.",
+      title: "Suporte kontinyu",
+      desc: "Ajuda tekniku ne'ebe responsivu no manutensaun regular atu website hela seguru.",
     },
   ],
 } as const;
 
 export const homeCta = {
-  title: "Siap Untuk Meningkatkan Bisnis Anda ke Level Berikutnya?",
+  title: "Prontu atu hasa'e ita nia biznes ba nivel ida seluk?",
   description:
-    "Ayo diskusikan proyek impian Anda dengan tim ahli kami. Konsultasi pertama sepenuhnya gratis tanpa komitmen apa pun.",
+    "Mai ita koalia kona-ba ita nia projetu. Konsultasaun primeiru gratis, la iha obrigasaun.",
   whatsappLink: "https://wa.me/6281234567890",
-  whatsappLabel: "Chat WhatsApp Kami",
+  whatsappLabel: "Koalia iha WhatsApp",
 } as const;
 
 export const homeFooter = {
   description:
-    "Software House profesional yang berbasis di Indonesia, fokus pada kualitas, inovasi, dan hasil nyata bagi klien kami.",
-  mainServices: ["Web Development", "Mobile App Dev", "UI/UX Design", "Digital Marketing"],
+    "Software house profisional ne'ebe baseada iha Indonesia, foku ba kualidade, inovasaun, no rezultadu real ba kliente.",
+  mainServices: [
+    "Perfil Empreza",
+    "Hotel no Resort",
+    "Eskola no Kampus",
+    "Aplikasaun Tuir Presiza",
+  ],
   navigation: [
-    { label: "Tentang Kami", href: "/tentang-kami" },
+    { label: "Kona-ba Ami", href: "/tentang-kami" },
     { label: "Portofolio", href: "/portofolio" },
-    { label: "Layanan", href: "/layanan" },
-    { label: "Kontak", href: "/kontak" },
+    { label: "Servisu", href: "/layanan" },
+    { label: "Kontaktu", href: "/kontak" },
   ],
   contact: {
     location: "Jakarta, Indonesia",
@@ -130,5 +135,5 @@ export const homeFooter = {
     phone: "+62 812 3456 7890",
   },
   socials: ["Instagram", "LinkedIn", "Behance"],
-  copyright: "© 2026 Lorosae Digital. Seluruh Hak Cipta Dilindungi.",
+  copyright: "© 2026 Lorosae Digital. Direitu hotu protejidu.",
 } as const;

@@ -23,10 +23,10 @@ export function ContactContent({ initialSubject }: ContactContentProps) {
 
   const buttonLabel = useMemo(() => {
     if (status === "loading") {
-      return "Mengirim...";
+      return "Manda...";
     }
 
-    return "Kirim Pesan";
+    return "Manda Mensajen";
   }, [status]);
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
@@ -57,18 +57,18 @@ export function ContactContent({ initialSubject }: ContactContentProps) {
       const result = (await response.json()) as { message?: string };
 
       if (!response.ok) {
-        throw new Error(result.message || "Gagal mengirim pesan. Coba lagi.");
+        throw new Error(result.message || "La konsege manda mensajen. Favor koko fila.");
       }
 
       setStatus("success");
-      setFeedback(result.message || "Pesan terkirim. Tim kami akan segera menghubungi Anda.");
+      setFeedback(result.message || "Mensajen manda ona. Tim ami sei kontaktu ita lalais.");
       form.reset();
     } catch (error) {
       setStatus("error");
       setFeedback(
         error instanceof Error
           ? error.message
-          : "Terjadi kendala saat mengirim pesan. Coba beberapa saat lagi.",
+          : "Iha problema kiik bainhira manda mensajen. Favor koko iha tempu seluk.",
       );
     }
   }
@@ -87,10 +87,10 @@ export function ContactContent({ initialSubject }: ContactContentProps) {
       <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[0.9fr_1.6fr] lg:px-8">
         <aside className="reveal-up" style={{ animationDelay: "0.08s" }}>
           <h2 className="text-[1.9rem] font-semibold leading-tight tracking-tight sm:text-[2.3rem]">
-            Informasi Kontak
+            Informasaun Kontaktu
           </h2>
           <p className="mt-5 max-w-sm text-sm leading-7 text-slate-500 sm:text-base">
-            Silakan hubungi kami melalui saluran berikut untuk konsultasi gratis.
+            Favor kontaktu ami liu husi kanal sira ne'e ba konsultasaun gratis.
           </p>
 
           <div className="mt-8 space-y-7">
@@ -99,7 +99,7 @@ export function ContactContent({ initialSubject }: ContactContentProps) {
                 <MapPin className="h-5 w-5" />
               </div>
               <div>
-                <h3 className="text-lg font-semibold text-[#1E9B84]">Kantor Pusat</h3>
+                <h3 className="text-lg font-semibold text-[#1E9B84]">Eskritorio Prinsipal</h3>
                 <p className="mt-1 text-sm leading-7 text-slate-500 sm:text-base">
                   Jl. Sudirman No. 123, SCBD, Jakarta Selatan, Indonesia
                 </p>
@@ -111,7 +111,7 @@ export function ContactContent({ initialSubject }: ContactContentProps) {
                 <Mail className="h-5 w-5" />
               </div>
               <div>
-                <h3 className="text-lg font-semibold text-[#1E9B84]">Email Kami</h3>
+                <h3 className="text-lg font-semibold text-[#1E9B84]">Email Ami</h3>
                 <p className="mt-1 text-sm leading-7 text-slate-500 sm:text-base">
                   {companyProfile.email}
                 </p>
@@ -123,7 +123,7 @@ export function ContactContent({ initialSubject }: ContactContentProps) {
                 <Phone className="h-5 w-5" />
               </div>
               <div>
-                <h3 className="text-lg font-semibold text-[#1E9B84]">Telepon</h3>
+                <h3 className="text-lg font-semibold text-[#1E9B84]">Telefona</h3>
                 <p className="mt-1 text-sm leading-7 text-slate-500 sm:text-base">
                   +62 (21) 555-0123
                   <br />
@@ -134,7 +134,7 @@ export function ContactContent({ initialSubject }: ContactContentProps) {
           </div>
 
           <div className="mt-10 border-t border-slate-200 pt-7">
-            <p className="text-sm font-semibold uppercase tracking-[0.14em] text-slate-400">Ikuti Kami</p>
+            <p className="text-sm font-semibold uppercase tracking-[0.14em] text-slate-400">Tuir Ami</p>
 
             <div className="mt-5 flex items-center gap-3">
               <a
@@ -157,7 +157,7 @@ export function ContactContent({ initialSubject }: ContactContentProps) {
           className="rounded-[28px] border border-[#E4EBE8] bg-white p-6 shadow-[0_16px_40px_rgba(15,23,42,0.04)] sm:p-8 md:p-10 reveal-up"
           style={{ animationDelay: "0.16s" }}
         >
-          <h2 className="text-[1.8rem] font-semibold tracking-tight text-[#1E9B84]">Kirim Pesan</h2>
+          <h2 className="text-[1.8rem] font-semibold tracking-tight text-[#1E9B84]">Manda Mensajen</h2>
 
           <form className="mt-8 space-y-6" onSubmit={handleSubmit}>
             <input
@@ -172,13 +172,13 @@ export function ContactContent({ initialSubject }: ContactContentProps) {
             <div className="grid gap-5 md:grid-cols-2">
               <div>
                 <label htmlFor="name" className="mb-3 block text-sm font-semibold text-slate-700">
-                  Nama Lengkap
+                  Naran kompletu
                 </label>
                 <input
                   id="name"
                   name="name"
                   type="text"
-                  placeholder="Masukkan nama Anda"
+                  placeholder="Hatama ita nia naran"
                   required
                   minLength={2}
                   maxLength={80}
@@ -188,7 +188,7 @@ export function ContactContent({ initialSubject }: ContactContentProps) {
 
               <div>
                 <label htmlFor="email" className="mb-3 block text-sm font-semibold text-slate-700">
-                  Alamat Email
+                  Endereso email
                 </label>
                 <input
                   id="email"
@@ -204,14 +204,14 @@ export function ContactContent({ initialSubject }: ContactContentProps) {
 
             <div>
               <label htmlFor="subject" className="mb-3 block text-sm font-semibold text-slate-700">
-                Subjek
+                  Subjek
               </label>
               <input
                 id="subject"
                 name="subject"
                 type="text"
                 defaultValue={initialSubject}
-                placeholder="Apa yang ingin Anda bicarakan?"
+                  placeholder="Ita hakarak koalia kona-ba saida?"
                 required
                 minLength={3}
                 maxLength={120}
@@ -221,13 +221,13 @@ export function ContactContent({ initialSubject }: ContactContentProps) {
 
             <div>
               <label htmlFor="message" className="mb-3 block text-sm font-semibold text-slate-700">
-                Pesan
+                  Mensajen
               </label>
               <textarea
                 id="message"
                 name="message"
                 rows={7}
-                placeholder="Tuliskan detail proyek atau pertanyaan Anda..."
+                placeholder="Hakerek detallu projetu ka pergunta ita..."
                 required
                 minLength={10}
                 maxLength={2000}

@@ -22,7 +22,7 @@ export function HomeFooter() {
         </div>
 
         <div>
-          <h3 className="text-sm font-semibold text-slate-900">Layanan Utama</h3>
+          <h3 className="text-sm font-semibold text-slate-900">Servisu Prinsipal</h3>
           <ul className="mt-5 space-y-3 text-sm text-slate-500">
             {homeFooter.mainServices.map((service) => (
               <li key={service}>{service}</li>
@@ -31,7 +31,7 @@ export function HomeFooter() {
         </div>
 
         <div>
-          <h3 className="text-sm font-semibold text-slate-900">Navigasi</h3>
+          <h3 className="text-sm font-semibold text-slate-900">Navigasaun</h3>
           <ul className="mt-5 space-y-3 text-sm text-slate-500">
             {homeFooter.navigation.map((item) => (
               <li key={item.href}>
@@ -44,7 +44,7 @@ export function HomeFooter() {
         </div>
 
         <div>
-          <h3 className="text-sm font-semibold text-slate-900">Hubungi Kami</h3>
+          <h3 className="text-sm font-semibold text-slate-900">Kontaktu Ami</h3>
           <ul className="mt-5 space-y-4 text-sm text-slate-500">
             <li className="flex items-start gap-3">
               <MapPin className="mt-0.5 h-4 w-4 text-[#1E9B84]" />

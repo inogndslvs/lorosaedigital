@@ -9,12 +9,12 @@ export function AboutCta() {
 
         <div className="relative mx-auto max-w-4xl text-center">
           <h2 className="text-[2rem] font-semibold leading-tight tracking-tight sm:text-[2.5rem] md:text-[2.9rem]">
-            Siap Membangun Website atau Solusi Digital untuk Bisnis Anda?
+            Prontu atu halo website ka solusaun digital ba ita nia biznes?
           </h2>
 
           <p className="mx-auto mt-6 max-w-3xl text-sm leading-7 text-white/85 sm:text-base">
-            Konsultasikan kebutuhan bisnis atau lembaga Anda bersama Lorosae Digital. Kami siap
-            membantu Anda memiliki website dan solusi digital yang profesional, modern, dan sesuai
+            Konsulta ita nia kebutuhan biznes ka institusaun hamutuk ho Lorosae Digital. Ami pronto
+            ajuda ita iha website no solusaun digital ne'ebe profisional, modernu, no tuir
             kebutuhan.
           </p>
 
@@ -25,7 +25,7 @@ export function AboutCta() {
             className="mt-8 inline-flex items-center justify-center gap-3 rounded-xl bg-white px-6 py-4 text-sm font-semibold text-slate-900 shadow-lg transition hover:-translate-y-px"
           >
             <PhoneCall className="h-4 w-4" />
-            Chat WhatsApp Kami
+            Koalia iha WhatsApp
           </a>
         </div>
       </div>

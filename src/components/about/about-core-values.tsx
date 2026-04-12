@@ -2,21 +2,21 @@ import { ShieldCheck, Sparkles, Zap } from "lucide-react";
 
 const coreValues = [
   {
-    title: "Inovasi",
+    title: "Inovasaun",
     description:
-      "Menciptakan solusi baru untuk setiap tantangan digital yang dihadapi klien kami.",
+      "Halo solusaun foun ba desafiu digital ne'ebe kliente sira enfrenta.",
     icon: Sparkles,
   },
   {
-    title: "Integritas",
+    title: "Integridade",
     description:
-      "Menjunjung tinggi etika kerja, kejujuran, dan transparansi dalam setiap proyek.",
+      "Foka ba etika serbisu, onestidade, no transparensia iha projetu hotu.",
     icon: ShieldCheck,
   },
   {
-    title: "Kualitas",
+    title: "Kualidade",
     description:
-      "Memberikan standar pengerjaan terbaik untuk kepuasan maksimal pengguna.",
+      "Fornese padraun serbisu diak liu atu satisfasaun maksimu ba uza-na'in.",
     icon: Zap,
   },
 ];
@@ -27,7 +27,7 @@ export function AboutCoreValues() {
       <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <div>
           <h2 className="text-[1.9rem] font-semibold leading-tight tracking-tight text-[#184F49] sm:text-[2.3rem]">
-            Nilai Utama Kami
+            Valor Prinsipal Ami
           </h2>
         </div>
 

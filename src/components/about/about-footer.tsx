@@ -16,27 +16,27 @@ export function AboutFooter() {
           </Link>
 
           <p className="mt-5 max-w-xs text-sm leading-7 text-slate-500">
-            Software House profesional yang berbasis di Indonesia, fokus pada kualitas, inovasi,
-            dan hasil nyata bagi klien kami.
+            Software house profisional ne'ebe baseada iha Indonesia, foku ba kualidade, inovasaun,
+            no rezultadu real ba kliente.
           </p>
         </div>
 
         <div>
-          <h3 className="text-sm font-semibold text-slate-900">Layanan Utama</h3>
+          <h3 className="text-sm font-semibold text-slate-900">Servisu Prinsipal</h3>
           <ul className="mt-5 space-y-3 text-sm text-slate-500">
-            <li>Web Development</li>
-            <li>Mobile App Dev</li>
-            <li>UI/UX Design</li>
-            <li>Digital Marketing</li>
+            <li>Perfil Empreza</li>
+            <li>Hotel no Resort</li>
+            <li>Eskola no Kampus</li>
+            <li>Aplikasaun Tuir Presiza</li>
           </ul>
         </div>
 
         <div>
-          <h3 className="text-sm font-semibold text-slate-900">Navigasi</h3>
+          <h3 className="text-sm font-semibold text-slate-900">Navigasaun</h3>
           <ul className="mt-5 space-y-3 text-sm text-slate-500">
             <li>
               <Link href="/tentang-kami" className="hover:text-[#1E9B84]">
-                Tentang Kami
+                Kona-ba Ami
               </Link>
             </li>
             <li>
@@ -46,19 +46,19 @@ export function AboutFooter() {
             </li>
             <li>
               <Link href="/layanan" className="hover:text-[#1E9B84]">
-                Layanan
+                Servisu
               </Link>
             </li>
             <li>
               <Link href="/kontak" className="hover:text-[#1E9B84]">
-                Kontak
+                Kontaktu
               </Link>
             </li>
           </ul>
         </div>
 
         <div>
-          <h3 className="text-sm font-semibold text-slate-900">Hubungi Kami</h3>
+          <h3 className="text-sm font-semibold text-slate-900">Kontaktu Ami</h3>
           <ul className="mt-5 space-y-4 text-sm text-slate-500">
             <li className="flex items-start gap-3">
               <MapPin className="mt-0.5 h-4 w-4 text-[#1E9B84]" />
@@ -78,7 +78,7 @@ export function AboutFooter() {
 
       <div className="border-t border-slate-300/80">
         <div className="mx-auto flex w-full max-w-7xl flex-col gap-4 px-4 py-6 text-xs text-slate-500 sm:px-6 sm:text-sm lg:flex-row lg:items-center lg:justify-between lg:px-8">
-          <p>© 2026 Lorosae Digital. Seluruh Hak Cipta Dilindungi.</p>
+          <p>© 2026 Lorosae Digital. Direitu hotu protejidu.</p>
           <div className="flex items-center gap-4">
             <a href="#" className="hover:text-[#1E9B84]">
               Instagram

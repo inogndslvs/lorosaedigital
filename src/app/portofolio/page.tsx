@@ -7,7 +7,7 @@ import { PortfolioList } from "@/components/portfolio/portfolio-list";
 
 export const metadata: Metadata = {
   title: "Portofolio",
-  description: "Contoh proyek yang pernah dikerjakan Lorosae Digital.",
+  description: "Exemplu projetu sira ne'ebe Lorosae Digital halo ona.",
 };
 
 export default function PortofolioPage() {

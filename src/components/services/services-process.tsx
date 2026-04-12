@@ -1,23 +1,23 @@
 const processes = [
   {
     number: "01",
-    title: "Discovery",
-    description: "Analisis kebutuhan fitur dan struktur navigasi website Anda.",
+    title: "Deskuberta",
+    description: "Analiza necessidade feature no estrutura navigasaun ita nia website.",
   },
   {
     number: "02",
-    title: "UI/UX Design",
-    description: "Mendesain tampilan website yang modern dan ramah pengguna.",
+    title: "Dezenhu UI/UX",
+    description: "Dezenha aparensia website ne'ebe modernu no fasil uza.",
   },
   {
     number: "03",
-    title: "Coding",
-    description: "Pengembangan front-end dan back-end dengan teknologi terkini.",
+    title: "Koding",
+    description: "Dezenvolvimentu front-end no back-end ho teknologia foun.",
   },
   {
     number: "04",
     title: "Go-Live",
-    description: "Setup hosting, domain, dan optimasi SEO awal sebelum rilis.",
+    description: "Setup hosting, domain, no otimiza SEO inisial antes release.",
   },
 ];
 
@@ -27,11 +27,10 @@ export function ServicesProcess() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div>
           <h2 className="text-[1.9rem] font-semibold leading-tight tracking-tight sm:text-[2.3rem]">
-            Proses Kerja Kami
+            Proses Serbisu Ami
           </h2>
           <p className="mt-4 max-w-2xl text-sm leading-7 text-slate-500">
-            Metodologi terstruktur untuk menjamin keberhasilan website Anda dari konsep hingga
-            online.
+            Metodologia ne'ebe klaru atu garante susesu website husi konseitu to'o online.
           </p>
         </div>
 

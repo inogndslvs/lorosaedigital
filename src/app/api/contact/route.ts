@@ -31,23 +31,23 @@ function validatePayload(payload: ContactPayload) {
   const message = sanitize(payload.message || "");
 
   if (payload.website) {
-    return { error: "Permintaan tidak valid." };
+    return { error: "Pedidu la validu." };
   }
 
   if (name.length < 2 || name.length > 80) {
-    return { error: "Nama harus 2 sampai 80 karakter." };
+    return { error: "Naran tenke 2 to 80 karakter." };
   }
 
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 120) {
-    return { error: "Alamat email tidak valid." };
+    return { error: "Endereso email la validu." };
   }
 
   if (subject.length < 3 || subject.length > 120) {
-    return { error: "Subjek harus 3 sampai 120 karakter." };
+    return { error: "Subjek tenke 3 to 120 karakter." };
   }
 
   if (message.length < 10 || message.length > 2000) {
-    return { error: "Pesan harus 10 sampai 2000 karakter." };
+    return { error: "Mensajen tenke 10 to 2000 karakter." };
   }
 
   return {
@@ -101,7 +101,7 @@ async function verifyTurnstile(token: string, ip?: string) {
 export async function POST(request: NextRequest) {
   if (!resend) {
     return NextResponse.json(
-      { message: "Server email belum dikonfigurasi. Hubungi administrator." },
+      { message: "Server email seidauk konfigura. Favor kontaktu admin." },
       { status: 500 },
     );
   }
@@ -111,7 +111,7 @@ export async function POST(request: NextRequest) {
   try {
     payload = (await request.json()) as ContactPayload;
   } catch {
-    return NextResponse.json({ message: "Payload tidak valid." }, { status: 400 });
+    return NextResponse.json({ message: "Payload la validu." }, { status: 400 });
   }
 
   const validation = validatePayload(payload);
@@ -125,7 +125,7 @@ export async function POST(request: NextRequest) {
 
   if (!turnstileOk) {
     return NextResponse.json(
-      { message: "Verifikasi keamanan gagal. Silakan coba lagi." },
+      { message: "Verifikasaun seguransa falla. Favor koko fila." },
       { status: 400 },
     );
   }
@@ -156,12 +156,12 @@ export async function POST(request: NextRequest) {
     });
 
     return NextResponse.json(
-      { message: "Pesan berhasil dikirim. Terima kasih sudah menghubungi kami." },
+      { message: "Mensajen manda ho susesu. Obrigadu tuir kontaktu ami." },
       { status: 200 },
     );
   } catch {
     return NextResponse.json(
-      { message: "Gagal mengirim pesan. Silakan coba beberapa saat lagi." },
+      { message: "La konsege manda mensajen. Favor koko iha tempu seluk." },
       { status: 502 },
     );
   }

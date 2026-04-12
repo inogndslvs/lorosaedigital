@@ -4,14 +4,14 @@ import Image from "next/image";
 import { useMemo, useState } from "react";
 
 type Category =
-  | "Semua"
-  | "Company Profile"
+  | "Hotu"
+  | "Perfil Kompania"
   | "Landing Page"
   | "E-commerce"
-  | "School Website";
+  | "Website Eskola";
 
 type PortfolioItem = {
-  category: Exclude<Category, "Semua">;
+  category: Exclude<Category, "Hotu">;
   tag: string;
   title: string;
   description: string;
@@ -19,20 +19,20 @@ type PortfolioItem = {
 };
 
 const categories: Category[] = [
-  "Semua",
-  "Company Profile",
+  "Hotu",
+  "Perfil Kompania",
   "Landing Page",
   "E-commerce",
-  "School Website",
+  "Website Eskola",
 ];
 
 const portfolioItems: PortfolioItem[] = [
   {
-    category: "Company Profile",
-    tag: "COMPANY PROFILE",
+    category: "Perfil Kompania",
+    tag: "PERFIL KOMPANIA",
     title: "Corporate Web Solutions",
     description:
-      "Penyelesaian website korporat dengan desain elegan untuk meningkatkan kredibilitas brand di mata klien.",
+      "Website korporativu ho dezenhu elegante atu hasa'e kredibilidade brand iha kliente nia matan.",
     image:
       "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80",
   },
@@ -41,7 +41,7 @@ const portfolioItems: PortfolioItem[] = [
     tag: "LANDING PAGE",
     title: "Modern SaaS Landing",
     description:
-      "Optimasi konversi tinggi untuk startup teknologi dengan antarmuka yang intuitif dan menarik.",
+      "Otimiza konversaun aas ba startup teknologia ho antarmuka intuitivu no atrativu.",
     image:
       "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80",
   },
@@ -50,16 +50,16 @@ const portfolioItems: PortfolioItem[] = [
     tag: "E-COMMERCE",
     title: "EcoCommerce Platform",
     description:
-      "Platform belanja online ramah lingkungan dengan sistem pembayaran terintegrasi yang aman.",
+      "Platform sosa online ne'ebe diak ba ambiente ho sistema pagamentu integradu ne'ebe seguru.",
     image:
       "https://images.unsplash.com/photo-1512436991641-6745cdb1723f?auto=format&fit=crop&w=1200&q=80",
   },
   {
-    category: "School Website",
-    tag: "SCHOOL WEBSITE",
+    category: "Website Eskola",
+    tag: "WEBSITE ESKOLA",
     title: "Green Valley School",
     description:
-      "Sistem informasi sekolah terpadu yang memudahkan komunikasi antara guru, siswa, dan orang tua.",
+      "Sistema informasaun eskola integradu ne'ebe fasilita komunikasaun entre professor, estudante, no pais.",
     image:
       "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=80",
   },
@@ -68,7 +68,7 @@ const portfolioItems: PortfolioItem[] = [
     tag: "LANDING PAGE",
     title: "TechHub Developer Portal",
     description:
-      "Pusat dokumentasi dan portal pengembang dengan fitur pencarian yang cepat dan navigasi yang rapi.",
+      "Sentru dokumentasaun no portal dezenvolvedor ho feature buka lalais no navigasaun ne'ebe rapi.",
     image:
       "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1200&q=80",
   },
@@ -77,17 +77,17 @@ const portfolioItems: PortfolioItem[] = [
     tag: "E-COMMERCE",
     title: "Vogue Fashion Store",
     description:
-      "Toko fashion online minimalis dengan pengalaman belanja yang halus dan struktur produk yang jelas.",
+      "Loja fashion online minimalista ho experientia sosa ne'ebe diak no estrutura produtu ne'ebe klaru.",
     image:
       "https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1200&q=80",
   },
 ];
 
 export function PortfolioList() {
-  const [activeCategory, setActiveCategory] = useState<Category>("Semua");
+  const [activeCategory, setActiveCategory] = useState<Category>("Hotu");
 
   const filteredItems = useMemo(() => {
-    if (activeCategory === "Semua") {
+    if (activeCategory === "Hotu") {
       return portfolioItems;
     }
 
@@ -99,7 +99,7 @@ export function PortfolioList() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
           <h2 className="text-[1.9rem] font-semibold leading-tight tracking-tight sm:text-[2.3rem]">
-            Telusuri Portofolio
+            Buka Portofolio
           </h2>
 
           <div className="flex flex-wrap gap-3">
@@ -157,7 +157,7 @@ export function PortfolioList() {
             type="button"
             className="inline-flex items-center justify-center rounded-xl border border-[#1E9B84] bg-transparent px-8 py-3.5 text-sm font-semibold text-[#1E9B84] transition hover:bg-[#F3FBF8]"
           >
-            Lihat Lebih Banyak Proyek
+            Haree Projetu Seluk
           </button>
         </div>
       </div>

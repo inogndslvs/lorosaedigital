@@ -51,7 +51,7 @@ export function HomeNavbar() {
             href="/kontak"
             className="inline-flex items-center rounded-xl bg-[#1E9B84] px-5 py-3 text-sm font-semibold text-white shadow-[0_10px_20px_rgba(30,155,132,0.25)] transition hover:opacity-90"
           >
-            Mulai Proyek
+            Hahu Projetu
           </Link>
         </div>
 
@@ -86,7 +86,7 @@ export function HomeNavbar() {
               className="mt-2 inline-flex items-center justify-center rounded-xl bg-[#1E9B84] px-4 py-3 text-sm font-semibold text-white"
               onClick={() => setMobileMenuOpen(false)}
             >
-              Mulai Proyek
+              Hahu Projetu
             </Link>
           </div>
         </div>

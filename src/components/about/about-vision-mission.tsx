@@ -1,9 +1,9 @@
 import { Check, Eye, Zap } from "lucide-react";
 
 const missionItems = [
-  "Memberikan solusi perangkat lunak yang berkualitas tinggi dan mudah digunakan.",
-  "Terus berinovasi mengikuti perkembangan tren teknologi global.",
-  "Membangun kemitraan jangka panjang yang didasarkan pada kepercayaan dan kesuksesan bersama.",
+  "Fornese solusaun software kualidade aas no fasil uza.",
+  "Kontinua inovasaun tuir dezenvolvimentu tren teknologia global.",
+  "Hakiak parteria ba tempu naruk ho konfiansa no susesu hamutuk.",
 ];
 
 export function AboutVisionMission() {
@@ -15,12 +15,11 @@ export function AboutVisionMission() {
             <Eye className="h-6 w-6" />
           </div>
 
-          <h3 className="text-[1.5rem] font-semibold tracking-tight text-slate-900">Visi Kami</h3>
+          <h3 className="text-[1.5rem] font-semibold tracking-tight text-slate-900">Vizau Ami</h3>
 
           <p className="mt-4 text-sm leading-7 text-slate-500 sm:text-base">
-            Menjadi pemimpin dalam transformasi digital di wilayah ini, memberdayakan setiap
-            entitas bisnis dan organisasi melalui teknologi yang inklusif, berkelanjutan, dan
-            kelas dunia.
+            Sai lider iha transformasaun digital iha rejiaun ne'e, ajuda biznes no organizasaun
+            hotu liu teknologia ne'ebe inklusivu, sustentavel, no nivel mundu.
           </p>
         </div>
 
@@ -29,7 +28,7 @@ export function AboutVisionMission() {
             <Zap className="h-6 w-6" />
           </div>
 
-          <h3 className="text-[1.5rem] font-semibold tracking-tight text-slate-900">Misi Kami</h3>
+          <h3 className="text-[1.5rem] font-semibold tracking-tight text-slate-900">Misaun Ami</h3>
 
           <div className="mt-5 space-y-4">
             {missionItems.map((item) => (

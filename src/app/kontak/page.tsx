@@ -6,8 +6,8 @@ import { ContactMap } from "@/components/contact/contact-map";
 import { HomeNavbar } from "@/components/home/home-navbar";
 
 export const metadata: Metadata = {
-  title: "Kontak",
-  description: "Hubungi Lorosae Digital untuk diskusi kebutuhan digital bisnis Anda.",
+  title: "Kontaktu",
+  description: "Kontaktu Lorosae Digital atu diskute ita nia kebutuhan digital biznes.",
 };
 
 type KontakPageProps = {

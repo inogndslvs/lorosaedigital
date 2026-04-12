@@ -33,7 +33,7 @@ export function AboutTeam() {
       <div className="mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8">
         <div>
           <h2 className="text-[2rem] font-semibold leading-tight tracking-tight text-slate-900 sm:text-[2.5rem]">
-            Tim Dibalik Layar
+            Tim iha lavalava
           </h2>
         </div>
 

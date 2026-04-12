@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     template: "%s | Lorosae Digital",
   },
   description:
-    "Lorosae Digital adalah agency digital yang membantu bisnis tumbuh lewat strategi, desain, dan pengembangan web.",
+    "Lorosae Digital mak ajensia digital ne'ebe ajuda biznes kresi liu ho estratejia, dezenhu, no dezenvolvimentu web.",
   icons: {
     icon: "/logo.svg",
     shortcut: "/logo.svg",

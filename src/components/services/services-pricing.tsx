@@ -4,37 +4,37 @@ import { Check } from "lucide-react";
 const pricingPlans = [
   {
     name: "Landing & Promo",
-    description: "Ideal untuk peluncuran produk atau kampanye singkat.",
-    price: "Custom",
+    description: "Diak liu ba lansamentu produtu ka kampanha badak.",
+    price: "Kustom",
     features: [
-      "1 Page Responsive Design",
-      "Copywriting Optimization",
-      "6 Months Maintenance",
+      "Dezenhu responsivu pajina 1",
+      "Otimiza copywriting",
+      "Manutensaun fulan 6",
     ],
     featured: false,
   },
   {
     name: "Corporate Web",
-    description: "Solusi website lengkap untuk identitas bisnis Anda.",
-    price: "Custom",
+    description: "Solusaun website kompletu ba identidade ita nia biznes.",
+    price: "Kustom",
     features: [
-      "Multi-page Corporate Site",
+      "Website korporativu multi-pajina",
       "Content Management System",
-      "SEO Basic Integration",
-      "1 Year Support & Updates",
+      "Integrasaun SEO basiku",
+      "Suporte no update tinan 1",
     ],
     featured: true,
-    badge: "Paling Populer",
+    badge: "Mais Popular",
   },
   {
     name: "Enterprise Portal",
-    description: "Aplikasi web custom dengan fitur kompleks.",
-    price: "Custom",
+    description: "Aplikasaun web custom ho feature komplexu.",
+    price: "Kustom",
     features: [
-      "Full Custom Logic & DB",
-      "High-Performance Backend",
-      "API & Security Audits",
-      "Priority Technical Support",
+      "Logika custom no DB kompletu",
+      "Backend performansa aas",
+      "Audit API no seguransa",
+      "Suporte tekniku prioridade",
     ],
     featured: false,
   },
@@ -46,11 +46,11 @@ export function ServicesPricing() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div>
           <h2 className="text-[1.9rem] font-semibold leading-tight tracking-tight sm:text-[2.3rem]">
-            Paket Pembuatan Website
+            Paket Hakiak Website
           </h2>
           <div className="mt-4 h-1 w-16 rounded-full bg-[#1E9B84]" />
           <p className="mt-4 max-w-2xl text-sm leading-7 text-slate-500">
-            Pilih paket pengembangan yang paling sesuai dengan target digital Anda.
+            Hili paket ne'ebe diak liu ba ita nia objetivu digital.
           </p>
         </div>
 
@@ -101,7 +101,7 @@ export function ServicesPricing() {
                     : "border border-[#1E9B84] bg-white text-[#1E9B84] hover:bg-[#F3FBF8]"
                 }`}
               >
-                Pilih Paket
+                Hili Paket
               </Link>
             </div>
           ))}

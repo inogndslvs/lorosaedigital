@@ -2,32 +2,32 @@ import { ArrowRight, Check, Globe, GraduationCap, LayoutTemplate, MonitorPlay } 
 
 const serviceCards = [
   {
-    title: "Website Company Profile",
+    title: "Website Perfil Kompania",
     description:
-      "Membangun kredibilitas perusahaan Anda dengan website profesional yang informatif dan elegan.",
+      "Hasae kredibilidade ita nia empresa ho website profisional ne'ebe informativu no elegante.",
     icon: LayoutTemplate,
-    points: ["Corporate Branding", "Responsive Design"],
+    points: ["Corporate Branding", "Dezenhu responsivu"],
   },
   {
-    title: "Landing Page & Microsite",
+    title: "Landing Page no Microsite",
     description:
-      "Website satu halaman yang dioptimalkan khusus untuk kampanye pemasaran dan konversi tinggi.",
+      "Website pajina ida ne'ebe otimiza ba kampanha marketing no konversaun aas.",
     icon: Globe,
-    points: ["High Conversion Rate", "Campaign Focused"],
+    points: ["Konversaun aas", "Foku ba kampanha"],
   },
   {
-    title: "Website Sekolah & Edukasi",
+    title: "Website Eskola no Edukasaun",
     description:
-      "Solusi portal informasi pendidikan lengkap dengan fitur manajemen pengumuman dan akademik.",
+      "Solusaun portal informasaun edukasaun ho feature ba jestaun anunsiu no akademiku.",
     icon: GraduationCap,
-    points: ["School Management", "Portal Berita & Galeri"],
+    points: ["Jestaun eskola", "Portal notisia no galeria"],
   },
   {
-    title: "Custom Web Application",
+    title: "Aplikasaun Web kustom",
     description:
-      "Aplikasi berbasis web kustom untuk kebutuhan bisnis spesifik seperti ERP, CRM, atau Dashboard.",
+      "Aplikasaun web kustom ba necessidade biznes espesifiku hanesan ERP, CRM, ka Dashboard.",
     icon: MonitorPlay,
-    points: ["Tailored Architecture", "API & DB Integration"],
+    points: ["Arquitetura personaliza", "Integrasaun API no DB"],
   },
 ];
 
@@ -37,7 +37,7 @@ export function ServicesCards() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div>
           <h2 className="text-[1.9rem] font-semibold leading-tight tracking-tight sm:text-[2.3rem]">
-            Layanan Pembuatan Website
+            Servisu Hakiak Website
           </h2>
           <div className="mt-4 h-1 w-16 rounded-full bg-[#1E9B84]" />
         </div>
@@ -72,7 +72,7 @@ export function ServicesCards() {
                 </div>
 
                 <a href="#cta" className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[#1E9B84]">
-                  Learn More
+                  Hatene liu tan
                   <ArrowRight className="h-4 w-4" />
                 </a>
               </div>

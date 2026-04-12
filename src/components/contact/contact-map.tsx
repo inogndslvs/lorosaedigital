@@ -8,7 +8,7 @@ export function ContactMap() {
         <div className="relative overflow-hidden">
           <Image
             src="/Body.png"
-            alt="Kunjungi kantor kami"
+            alt="Kunjungi eskritorio ami"
             width={1800}
             height={1080}
             className="h-80 w-full object-cover sm:h-105 lg:h-140"
@@ -21,13 +21,13 @@ export function ContactMap() {
               </div>
 
               <div>
-                <h3 className="text-xl font-semibold text-slate-900">Kunjungi Kami</h3>
+                <h3 className="text-xl font-semibold text-slate-900">Kunjungi Ami</h3>
                 <p className="mt-3 text-sm leading-7 text-slate-500">
-                  Kami berada di lokasi strategis pusat bisnis Jakarta untuk memudahkan kolaborasi.
+                  Ami iha lokalidade ne'ebe diak atu fasilita kolaborasaun.
                 </p>
 
                 <a href="#" className="mt-4 inline-flex items-center gap-2 text-sm font-semibold text-[#1E9B84]">
-                  Buka di Google Maps
+                  Loke iha Google Maps
                   <ArrowRight className="h-4 w-4" />
                 </a>
               </div>

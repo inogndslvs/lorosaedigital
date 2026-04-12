@@ -9,17 +9,16 @@ export function AboutHero() {
         <div className="order-2 lg:order-1 reveal-up reveal-up-delay-1">
           <div className="mb-5 inline-flex items-center gap-2 rounded-full bg-[#E7F7F2] px-3 py-2 text-[11px] font-semibold uppercase tracking-[0.12em] text-[#1E9B84]">
             <span className="h-2 w-2 rounded-full bg-[#1E9B84]" />
-            Established 2015
+            Estabelese 2015
           </div>
 
           <h1 className="max-w-2xl text-[2rem] font-semibold leading-[1.12] tracking-tight text-slate-900 sm:text-[2.5rem] md:text-[3.2rem]">
-            Membangun Masa Depan <span className="text-[#1E9B84]">Digital Bersama Kami</span>
+            Halo Futuru <span className="text-[#1E9B84]">Digital Hamutuk ho Ami</span>
           </h1>
 
           <p className="mt-5 max-w-xl text-[15px] leading-7 text-slate-600 sm:text-base">
-            Lorosae Digital adalah mitra teknologi yang berdedikasi untuk membantu bisnis
-            bertransformasi melalui solusi perangkat lunak yang inovatif, efisien, dan tepat
-            sasaran.
+            Lorosae Digital mak parceiru teknologia ne'ebe dedica atu ajuda biznes transforma
+            liu solusaun software ne'ebe inovativu, efisiente, no tuir saida ne'ebe presiza.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -27,7 +26,7 @@ export function AboutHero() {
               href="#cta"
               className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#1E9B84] px-5 py-4 text-sm font-semibold text-white shadow-[0_12px_24px_rgba(30,155,132,0.22)] transition hover:opacity-90"
             >
-              Konsultasi Gratis
+              Konsultasaun gratis
               <ArrowRight className="h-4 w-4" />
             </Link>
 
@@ -35,7 +34,7 @@ export function AboutHero() {
               href="#team"
               className="inline-flex items-center justify-center rounded-xl border border-slate-200 bg-white px-5 py-4 text-sm font-semibold text-slate-700 transition hover:bg-slate-50"
             >
-              Lihat Portfolio
+              Haree portofolio
             </Link>
           </div>
         </div>

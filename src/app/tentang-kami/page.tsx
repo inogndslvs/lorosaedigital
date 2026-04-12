@@ -9,8 +9,8 @@ import { AboutVisionMission } from "@/components/about/about-vision-mission";
 import { HomeNavbar } from "@/components/home/home-navbar";
 
 export const metadata: Metadata = {
-  title: "Tentang Kami",
-  description: "Profil dan cara kerja tim Lorosae Digital.",
+  title: "Kona-ba Ami",
+  description: "Profil no maneira serbisu tim Lorosae Digital.",
 };
 
 export default function TentangKamiPage() {

@@ -8,8 +8,8 @@ import { ServicesPricing } from "@/components/services/services-pricing";
 import { ServicesProcess } from "@/components/services/services-process";
 
 export const metadata: Metadata = {
-  title: "Layanan",
-  description: "Layanan Lorosae Digital untuk pengembangan website, desain, dan strategi digital.",
+  title: "Servisu",
+  description: "Servisu Lorosae Digital ba dezenvolvimentu website, dezenhu, no estratejia digital.",
 };
 
 export default function LayananPage() {

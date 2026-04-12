@@ -2,55 +2,55 @@ import type { NavItem, PortfolioItem, ServiceItem } from "@/types/site";
 
 export const companyProfile = {
   name: "Lorosae Digital",
-  tagline: "Digital Partner untuk bisnis yang ingin tumbuh konsisten.",
+  tagline: "Parceiru digital ba biznes ne'ebe hakarak kresi konsistente.",
   email: "hello@lorosaedigital.com",
   phone: "+62 812 0000 0000",
   location: "Kupang, Nusa Tenggara Timur",
 };
 
 export const navItems: NavItem[] = [
-  { label: "Beranda", href: "/" },
-  { label: "Layanan", href: "/layanan" },
+  { label: "Uma", href: "/" },
+  { label: "Servisu", href: "/layanan" },
   { label: "Portofolio", href: "/portofolio" },
-  { label: "Tentang Kami", href: "/tentang-kami" },
-  { label: "Kontak", href: "/kontak" },
+  { label: "Kona-ba Ami", href: "/tentang-kami" },
+  { label: "Kontaktu", href: "/kontak" },
 ];
 
 export const serviceItems: ServiceItem[] = [
   {
-    title: "Website Development",
+    title: "Dezenvolvimentu Website",
     description:
-      "Membangun website company profile, landing page, dan portal bisnis yang cepat, responsif, dan SEO-friendly.",
+      "Hakiak website perfil kompania, landing page, no portal biznes ne'ebe rapidu, responsivu, no SEO-friendly.",
   },
   {
-    title: "Brand & Visual Design",
+    title: "Brand no Dezenhu Visual",
     description:
-      "Merancang identitas visual yang konsisten agar brand tampil profesional di semua kanal digital.",
+      "Halo identidade visual ne'ebe konsistente atu brand haree profisional iha kanal digital hotu.",
   },
   {
-    title: "Digital Strategy",
+    title: "Estratejia Digital",
     description:
-      "Menyusun strategi konten dan funnel digital agar aktivitas online lebih terarah dan terukur.",
+      "Hakiak estratejia kontentu no funnel digital atu atividade online bele medida no diretu.",
   },
 ];
 
 export const portfolioItems: PortfolioItem[] = [
   {
-    name: "Website Company Profile - Industri Kreatif",
+    name: "Website Perfil Kompania - Industria Kreativu",
     category: "Web Development",
     summary:
-      "Redesign website dengan fokus pada kejelasan layanan dan peningkatan konversi lead.",
+      "Redesign website ho foku ba klaridade servisu no hasa'e konversaun lead.",
   },
   {
-    name: "Landing Page Campaign - Edukasi",
+    name: "Landing Page Kampanha - Edukasaun",
     category: "Campaign Page",
     summary:
-      "Membuat landing page untuk kampanye pendaftaran dengan alur yang sederhana dan cepat.",
+      "Halo landing page ba kampanha registrasaun ho dalan simple no rapidu.",
   },
   {
     name: "Brand Refresh - UMKM Lokal",
     category: "Brand Design",
     summary:
-      "Penyegaran identitas visual untuk meningkatkan kredibilitas dan konsistensi brand.",
+      "Atualiza identidade visual atu hasa'e kredibilidade no konsistensia brand.",
   },
 ];
